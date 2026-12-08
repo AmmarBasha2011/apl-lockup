@@ -1,0 +1,20 @@
+{
+  "name": "lockup",
+  "package": "lockup",
+  "version": "1.0.0",
+  "title": "مكتبة lockup — مكتبة lockup للغة APL للغة APL",
+  "description": "مكتبة lockup للغة APL. كلمات عربية للغة APL تلف حزمة lockup.",
+  "entry": "lockup_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lockup"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lockup"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lockup"
+}
