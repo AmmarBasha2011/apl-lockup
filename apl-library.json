@@ -3,7 +3,7 @@
  "package": "lockup",
  "version": "1.0.0",
  "title": "مكتبة lockup للغة APL",
- "description": "مكتبة lockup للغة APL. كلمات عربية للغة APL تلف حزمة lockup.",
+ "description": "سمات ثابتة ومخفية للأصناف بأسماء عربية: مصانع النطاقات وإعادة الإسناد.",
  "entry": "lockup_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
